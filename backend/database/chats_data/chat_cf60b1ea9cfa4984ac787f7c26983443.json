@@ -1,0 +1,45 @@
+{
+  "session_id": "cf60b1ea-9cfa-4984-ac78-7f7c26983443",
+  "messages": [
+    {
+      "role": "user",
+      "content": "helloi"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello, Nikki. How may I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "how do you now I am Nikki?"
+    },
+    {
+      "role": "assistant",
+      "content": "We've had previous conversations, and you mentioned that Nikki is your nickname, in addition to your full name, Shani Kumar. I've kept that in mind for our interactions."
+    },
+    {
+      "role": "user",
+      "content": "but how you now, who is taking to you is Shani?"
+    },
+    {
+      "role": "assistant",
+      "content": "I recall our previous conversations, and I've maintained the context of our discussions. From that, I've inferred that you are indeed Shani Kumar, or Nikki, as you're also known."
+    },
+    {
+      "role": "user",
+      "content": "Hey Hrithik can you tell the weather today"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm ZiuroHire, not Hrithik. As for the weather, I can tell you that it's currently misty in Guwahati, Panikheti, with a temperature of 26.2 degrees Celsius and a humidity of 65%. Would you like to know the weather in a different location, Nikki?"
+    },
+    {
+      "role": "user",
+      "content": "Write a poem about the stars"
+    },
+    {
+      "role": "assistant",
+      "content": "Shani Kumar, the stars shine bright,\nA celestial showcase, on this Tuesday night,\nTheir twinkling light, a gentle hush,\nA reminder of the universe's gentle rush.\nTheir beauty is a sight to behold,\nA treasure to cherish, a story to be told."
+    }
+  ]
+}

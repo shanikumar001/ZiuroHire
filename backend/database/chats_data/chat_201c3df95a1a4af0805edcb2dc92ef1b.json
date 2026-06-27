@@ -1,0 +1,13 @@
+{
+  "session_id": "201c3df9-5a1a-4af0-805e-dcb2dc92ef1b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "tell me a short story"
+    },
+    {
+      "role": "assistant",
+      "content": "Shani Kumar, I've got one for you. A man walked into a library and asked the librarian, \"Do you have any books on Pavlov's dogs and Schrödinger's cat?\" The librarian replied, \"It rings a bell, but I'm not sure if it's here or not.\""
+    }
+  ]
+}

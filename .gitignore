@@ -1,0 +1,62 @@
+.env
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.bak
+
+
+# Ignore virtual environment directories
+venv/
+env/    
+
+data_to_test_ai/
+data_to_test_ai
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+
+# Root Node Modules
+node_modules/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Vector Index and temporary databases
+*.index
+*.faiss
+
+# Temp and Upload files
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+backend/app/uploads/bulk_temp/
+
+# Python cache & test tools
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.mypy_cache/
+
+template.pptx
+
+presentation.pptx

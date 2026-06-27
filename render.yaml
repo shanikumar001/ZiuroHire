@@ -1,0 +1,41 @@
+# Render Blueprint Specification for RITI AI
+# Deploy both the backend service and frontend static site together.
+
+services:
+  # -------------------------------------------------------------
+  # 1. PYTHON BACKEND SERVICE
+  # -------------------------------------------------------------
+  - type: web
+    name: riti-backend
+    env: python
+    rootDirectory: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: PYTHON_VERSION
+        value: 3.11.0 # Force modern Python version for package compatibility
+      - key: MONGODB_URI
+        sync: false # Set this in Render Dashboard (MongoDB connection string)
+      - key: GROQ_API_KEY
+        sync: false # Set this in Render Dashboard (Groq API Key)
+      - key: TAVILY_API_KEY
+        sync: false # Set this in Render Dashboard (Tavily Search API Key)
+      - key: ALLOWED_ORIGINS
+        value: "*" # Or set to your front-end domain on Render
+
+  # -------------------------------------------------------------
+  # 2. REACT FRONTEND STATIC SITE
+  # -------------------------------------------------------------
+  - type: web
+    name: riti-frontend
+    runtime: static
+    rootDirectory: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      # Rewrite rule to route all requests back to index.html (SPA Routing support)
+      - type: rewrite
+        source: /*
+        destination: /index.html

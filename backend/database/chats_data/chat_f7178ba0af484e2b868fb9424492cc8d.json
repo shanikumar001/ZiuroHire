@@ -1,0 +1,53 @@
+{
+  "session_id": "f7178ba0-af48-4e2b-868f-b9424492cc8d",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello, Who are you?"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm ZiuroHire, your AI assistant. I've had the pleasure of knowing you, Shani Kumar, and I'm familiar with your background in technology and your interests in Artificial Intelligence, Machine Learning, and software development. How can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "tell me my interest?"
+    },
+    {
+      "role": "assistant",
+      "content": "Your interests include Artificial Intelligence, Machine Learning, and software development, with a particular fondness for working with programming languages like Python and JavaScript, as well as technologies such as React, Node.js, and Electron."
+    },
+    {
+      "role": "user",
+      "content": "my nick name is nikki."
+    },
+    {
+      "role": "assistant",
+      "content": "I'll keep that in mind, Shani Kumar, or should I say, Nikki."
+    },
+    {
+      "role": "user",
+      "content": "can you tell me what's my nick name is?"
+    },
+    {
+      "role": "assistant",
+      "content": "Your nickname is Nikki."
+    },
+    {
+      "role": "user",
+      "content": "what is the capital of india?"
+    },
+    {
+      "role": "assistant",
+      "content": "The capital of India is New Delhi."
+    },
+    {
+      "role": "user",
+      "content": "what is the current weather in Guwahati, panikheti"
+    },
+    {
+      "role": "assistant",
+      "content": "According to the current weather report, Guwahati, Panikheti is experiencing moderate or heavy rain with thunder, with a temperature of 20.3 degrees Celsius and a humidity of 100%."
+    }
+  ]
+}

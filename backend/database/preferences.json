@@ -1,0 +1,15 @@
+{
+  "f44d56d2-7fd4-4014-869a-705b42b48a4f": {
+    "voice": "Google 日本語",
+    "theme": "dark",
+    "fontSize": 16,
+    "bubbleStyle": "minimal"
+  },
+  "bbf61a3d-ba25-4f99-b20b-94aee3f20e7b": {
+    "voice": "default",
+    "theme": "light",
+    "fontSize": 16,
+    "bubbleStyle": "sharp",
+    "voiceEnabled": true
+  }
+}

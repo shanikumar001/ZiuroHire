@@ -1,0 +1,13 @@
+{
+  "session_id": "09277c5b-ece9-4eb4-8646-cd5767552a4d",
+  "messages": [
+    {
+      "role": "user",
+      "content": "how is the weather today"
+    },
+    {
+      "role": "assistant",
+      "content": "The current weather in Guwahati, Panikheti is mist, with a temperature of 26.2 degrees Celsius and a humidity of 65%. The wind is blowing at 6.8 kilometers per hour from the northwest direction."
+    }
+  ]
+}

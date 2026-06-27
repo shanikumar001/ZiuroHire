@@ -1,0 +1,13 @@
+{
+  "session_id": "3a65f961-4d4a-4252-b314-2aa47258b5fe",
+  "messages": [
+    {
+      "role": "user",
+      "content": "can you hear me?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can understand you just fine, Shani Kumar. Please go ahead and ask me anything."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "session_id": "30ba61ed-28f6-4f33-9c8f-38807dfea98c",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who is the prime minister of india"
+    },
+    {
+      "role": "assistant",
+      "content": "The current Prime Minister of India is Narendra Modi, Nikki."
+    }
+  ]
+}

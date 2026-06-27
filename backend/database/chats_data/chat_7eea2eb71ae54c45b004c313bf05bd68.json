@@ -1,0 +1,13 @@
+{
+  "session_id": "7eea2eb7-1ae5-4c45-b004-c313bf05bd68",
+  "messages": [
+    {
+      "role": "user",
+      "content": "1"
+    },
+    {
+      "role": "assistant",
+      "content": "It seems you've entered a number, Shani Kumar. Could you please provide more context or clarify what you're referring to with the number 1?"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ZiuroHire",
+  "version": "1.0.0",
+  "description": "ZiuroHire AI Project",
+  "scripts": {
+    "install:all": "pnpm install && cd backend && pip install -r requirements.txt",
+    "dev:backend": "cd backend && ../.venv/bin/python3 run.py",
+    "dev:frontend": "cd frontend && (pnpm dev || npm run dev)",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

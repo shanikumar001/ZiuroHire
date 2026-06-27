@@ -1,0 +1,13 @@
+{
+  "session_id": "a6b51fc4-111c-40bb-a5be-923e0a024113",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello, Shani Kumar, or should I say, Nikki. How can I assist you today?"
+    }
+  ]
+}

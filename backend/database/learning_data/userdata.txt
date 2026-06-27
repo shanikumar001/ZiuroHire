@@ -1,0 +1,7 @@
+My name is Shani Kumar. I am a technology enthusiast and currently focused on learning and building projects in the fields of Artificial Intelligence, Machine Learning, and software development.
+
+I have experience working with programming languages such as Python and JavaScript, and I enjoy building real-world applications using technologies like React, Node.js, and Electron. I have worked on several projects, including an agri-marketplace platform and a desktop dashboard application, where I implemented features such as authentication systems and modern user interfaces.
+
+I also actively participate in hackathons, where I usually take the role of team leader and present our solutions to judges. These experiences have helped me improve my problem-solving, teamwork, and communication skills.
+
+I am always eager to learn new technologies and apply them to solve real problems. My goal is to grow as a software developer and contribute to innovative technology solutions.

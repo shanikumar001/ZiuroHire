@@ -1,0 +1,102 @@
+{
+  "jobs": {
+    "5b122b33-dce4-4233-8036-791f0d1c77ed": {
+      "role": "Senior AI Backend Engineer",
+      "company": null,
+      "location": null,
+      "experience_required": "4+ years",
+      "seniority": "Senior",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "REST APIs",
+        "LangChain",
+        "LLM integration (OpenAI, Groq, or Gemini)",
+        "RAG pipelines",
+        "vector databases (FAISS, Pinecone, or ChromaDB)",
+        "HuggingFace Transformers",
+        "Docker",
+        "Git",
+        "SQL/NoSQL databases"
+      ],
+      "preferred_skills": [
+        "cloud platforms (AWS, Azure, or GCP)",
+        "CI/CD pipelines",
+        "microservices architecture",
+        "contributions to open-source projects",
+        "GitHub portfolios",
+        "AI certifications",
+        "experience building enterprise SaaS products"
+      ],
+      "responsibilities": [
+        "designing and building scalable AI-powered applications",
+        "optimizing AI workflows",
+        "implementing semantic search",
+        "prompt engineering",
+        "deploying production-ready machine learning applications"
+      ],
+      "education_required": null,
+      "soft_skills": [
+        "problem-solving",
+        "communication",
+        "leadership",
+        "collaboration with cross-functional teams"
+      ],
+      "industry": null,
+      "salary_range": null,
+      "job_type": null,
+      "raw_text": "We are looking for a Senior AI Backend Engineer with 4+ years of experience in designing and building scalable AI-powered applications. The ideal candidate should have strong expertise in Python, FastAPI, REST APIs, LangChain, LLM integration (OpenAI, Groq, or Gemini), RAG pipelines, vector databases (FAISS, Pinecone, or ChromaDB), HuggingFace Transformers, Docker, Git, and SQL/NoSQL databases. Experience with cloud platforms (AWS, Azure, or GCP), CI/CD pipelines, and microservices architecture is highly preferred. The candidate should have experience optimizing AI workflows, implementing semantic search, prompt engineering, and deploying production-ready machine learning applications. Strong problem-solving skills, excellent communication, leadership experience, and the ability to collaborate with cross-functional teams are essential. Candidates with contributions to open-source projects, GitHub portfolios, AI certifications, or experience building enterprise SaaS products will be given preference.",
+      "id": "5b122b33-dce4-4233-8036-791f0d1c77ed",
+      "created_at": "2026-06-22T22:01:30.988264"
+    },
+    "e8bc386f-58bf-4424-89c9-1c760b2572e7": {
+      "role": "Senior AI Backend Engineer",
+      "company": null,
+      "location": null,
+      "experience_required": "4+ years",
+      "seniority": "Senior",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "REST APIs",
+        "LangChain",
+        "LLM integration (OpenAI, Groq, or Gemini)",
+        "RAG pipelines",
+        "vector databases (FAISS, Pinecone, or ChromaDB)",
+        "HuggingFace Transformers",
+        "Docker",
+        "Git",
+        "SQL/NoSQL databases"
+      ],
+      "preferred_skills": [
+        "cloud platforms (AWS, Azure, or GCP)",
+        "CI/CD pipelines",
+        "microservices architecture",
+        "contributions to open-source projects",
+        "GitHub portfolios",
+        "AI certifications",
+        "experience building enterprise SaaS products"
+      ],
+      "responsibilities": [
+        "designing and building scalable AI-powered applications",
+        "optimizing AI workflows",
+        "implementing semantic search",
+        "prompt engineering",
+        "deploying production-ready machine learning applications"
+      ],
+      "education_required": null,
+      "soft_skills": [
+        "problem-solving skills",
+        "communication",
+        "leadership",
+        "collaboration with cross-functional teams"
+      ],
+      "industry": null,
+      "salary_range": null,
+      "job_type": null,
+      "raw_text": "We are looking for a Senior AI Backend Engineer with 4+ years of experience in designing and building scalable AI-powered applications. The ideal candidate should have strong expertise in Python, FastAPI, REST APIs, LangChain, LLM integration (OpenAI, Groq, or Gemini), RAG pipelines, vector databases (FAISS, Pinecone, or ChromaDB), HuggingFace Transformers, Docker, Git, and SQL/NoSQL databases. Experience with cloud platforms (AWS, Azure, or GCP), CI/CD pipelines, and microservices architecture is highly preferred. The candidate should have experience optimizing AI workflows, implementing semantic search, prompt engineering, and deploying production-ready machine learning applications. Strong problem-solving skills, excellent communication, leadership experience, and the ability to collaborate with cross-functional teams are essential. Candidates with contributions to open-source projects, GitHub portfolios, AI certifications, or experience building enterprise SaaS products will be given preference.",
+      "id": "e8bc386f-58bf-4424-89c9-1c760b2572e7",
+      "created_at": "2026-06-22T22:01:55.816456"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "session_id": "5af2a5a0-dcd0-4721-b654-836dfdab6fee",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who is the cheif minister of bihar"
+    },
+    {
+      "role": "assistant",
+      "content": "The Chief Minister of Bihar is Nitish Kumar."
+    }
+  ]
+}

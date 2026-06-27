@@ -1,0 +1,13 @@
+{
+  "session_id": "ba6b45af-75de-4c2e-b5e6-e15aa3399f5b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who is richest person on earth"
+    },
+    {
+      "role": "assistant",
+      "content": "Nikki, according to current information, the richest person on earth is Bernard Arnault, with an estimated net worth of over $231 billion. He is the CEO of LVMH, the world's largest luxury goods company."
+    }
+  ]
+}

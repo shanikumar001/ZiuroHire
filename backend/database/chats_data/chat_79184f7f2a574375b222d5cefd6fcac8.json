@@ -1,0 +1,13 @@
+{
+  "session_id": "79184f7f-2a57-4375-b222-d5cefd6fcac8",
+  "messages": [
+    {
+      "role": "user",
+      "content": "can you generate image?"
+    },
+    {
+      "role": "assistant",
+      "content": "I can generate simple text-based images, but not complex visual images like photographs. I can create basic diagrams, flowcharts, or ASCII art using text characters. Would you like me to create something specific?"
+    }
+  ]
+}

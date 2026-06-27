@@ -1,0 +1,64 @@
+# Redrob Hackathon — Submission Metadata
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "team_antigravity"
+
+primary_contact:
+  name: "Antigravity Pair"
+  email: "antigravity@example.com"
+  phone: "+91-9999999999"
+
+team_members:
+  - name: "Antigravity Pair"
+    email: "antigravity@example.com"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/shanikumar001/RITI"
+
+sandbox_link: "https://huggingface.co/spaces/shanikumar001/redrob-ranker"
+
+reproduce_command: "python rank.py data_to_test_ai/India_runs_data_and_ai_challenge/candidates.jsonl data_to_test_ai/India_runs_data_and_ai_challenge/team_antigravity.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "MacBook Pro"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "macOS 14.2"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Cursor"
+
+ai_usage_summary: |
+  Used Gemini for coding, refactoring, and strategy development. Used Cursor as the IDE. No candidate data was sent to hosted APIs during the execution of the ranker.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Offline deterministic ranker with advanced filtering and dynamic reasoning generation. Filters out skills-based honeypots (>= 3 expert skills with 0 months duration) and career timeline anomalies. Weights candidates based on location fit, target experience (5-9 years), role-title relevance, and product vs service company history. Incorporates behavioral response rates and active status. Generates descriptive, fact-based candidate-specific reasonings matching Stage 4 specs. Runs under 40 seconds on 100K records.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

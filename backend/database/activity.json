@@ -1,0 +1,256 @@
+{
+  "activities": [
+    {
+      "type": "upload",
+      "description": "Resume uploaded: ",
+      "timestamp": "2026-06-22T21:49:59.078116",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "analysis",
+      "description": "Analyzed: ",
+      "timestamp": "2026-06-22T21:50:08.711125",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 0.0",
+      "timestamp": "2026-06-22T21:50:22.893783",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 0.0",
+      "timestamp": "2026-06-22T21:51:40.855622",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "interview",
+      "description": "Generated interview questions for: ",
+      "timestamp": "2026-06-22T21:51:58.461915",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 0.0",
+      "timestamp": "2026-06-22T21:52:54.839874",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 0.0",
+      "timestamp": "2026-06-22T21:53:28.317987",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 85.0",
+      "timestamp": "2026-06-22T21:55:37.980270",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: Balmiki Kumar",
+      "timestamp": "2026-06-22T21:55:42.500123",
+      "resume_id": "26f4b60b-7da6-4f41-b42c-fe914579062a"
+    },
+    {
+      "type": "analysis",
+      "description": "Analyzed: Balmiki Kumar",
+      "timestamp": "2026-06-22T21:57:04.543587",
+      "resume_id": "26f4b60b-7da6-4f41-b42c-fe914579062a"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 85.0",
+      "timestamp": "2026-06-22T21:57:57.777512",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "interview",
+      "description": "Generated interview questions for: ",
+      "timestamp": "2026-06-22T21:59:04.724788",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "job_created",
+      "description": "Job analyzed: Senior AI Backend Engineer",
+      "timestamp": "2026-06-22T22:01:30.989382",
+      "resume_id": null
+    },
+    {
+      "type": "job_created",
+      "description": "Job analyzed: Senior AI Backend Engineer",
+      "timestamp": "2026-06-22T22:01:55.817474",
+      "resume_id": null
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check:  — Score: 60.0",
+      "timestamp": "2026-06-22T22:02:12.434138",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "interview",
+      "description": "Generated interview questions for: ",
+      "timestamp": "2026-06-22T22:02:48.580936",
+      "resume_id": "72bf5ce9-eb5f-410d-9de1-a6a5ca77f1df"
+    },
+    {
+      "type": "ranking",
+      "description": "Ranked 2 candidates for: Senior AI Backend Engineer",
+      "timestamp": "2026-06-22T22:14:30.972059",
+      "resume_id": null
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T22:41:59.860612",
+      "resume_id": "a7a97b64-5d7e-4e02-9492-6d6ea595a316"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T22:42:22.442472",
+      "resume_id": "81e1fb52-0b8d-4d40-9474-2a5458ccef92"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: Balmiki Kumar",
+      "timestamp": "2026-06-22T22:43:37.163670",
+      "resume_id": "ba309961-19e6-4889-bb6d-f5ba8df95a12"
+    },
+    {
+      "type": "analysis",
+      "description": "Analyzed: Balmiki Kumar",
+      "timestamp": "2026-06-22T22:44:01.018984",
+      "resume_id": "ba309961-19e6-4889-bb6d-f5ba8df95a12"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check: Balmiki Kumar — Score: 60.0",
+      "timestamp": "2026-06-22T22:44:32.458001",
+      "resume_id": "26f4b60b-7da6-4f41-b42c-fe914579062a"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check: Balmiki Kumar — Score: 60.0",
+      "timestamp": "2026-06-22T22:45:30.150181",
+      "resume_id": "26f4b60b-7da6-4f41-b42c-fe914579062a"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: Balmiki Kumar",
+      "timestamp": "2026-06-22T22:47:12.062989",
+      "resume_id": "d3266b2c-014b-47ca-b7ee-480c88f631b9"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: Balmiki Kumar",
+      "timestamp": "2026-06-22T23:08:39.016720",
+      "resume_id": "0fee67eb-5dd9-42e9-ba80-dde54f334b9a"
+    },
+    {
+      "type": "ats_check",
+      "description": "ATS Check: Balmiki Kumar — Score: 85.0",
+      "timestamp": "2026-06-22T23:09:02.518528",
+      "resume_id": "26f4b60b-7da6-4f41-b42c-fe914579062a"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:11:17.272154",
+      "resume_id": "756c015d-7822-404c-913e-8d7a00402be4"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:12:24.421553",
+      "resume_id": "69840920-6b26-44c7-ace8-c68eda28bf27"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:13:59.884064",
+      "resume_id": "e8b384d7-3e65-43c0-8ea9-fd2d2b742f05"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:14:10.338039",
+      "resume_id": "82e07ac5-4c34-4e23-bde1-f9b797e0a622"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:14:16.535418",
+      "resume_id": "626e8152-8561-41b6-af1b-914180ae9c5b"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:15:21.094287",
+      "resume_id": "4e145a25-5793-440d-bfdd-afc967ac0099"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:15:44.505900",
+      "resume_id": "1c4eb41d-1fd3-4f36-b05c-f501fe8c9c83"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:17:02.033389",
+      "resume_id": "1ab8fdf2-465f-481b-8ee1-4a4c364b8a11"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: Balmiki Kumar",
+      "timestamp": "2026-06-22T23:17:58.965250",
+      "resume_id": "51dadbf2-1e66-47c6-8ba3-73a29827a81e"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:20:45.561715",
+      "resume_id": "df251555-c805-459f-b7ae-147f10adab88"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:25:45.150038",
+      "resume_id": "202110fa-ef96-4340-a578-4e6e0570af5b"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:26:27.398790",
+      "resume_id": "0b29027b-0057-4d2d-be61-866c4948720d"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:28:16.785938",
+      "resume_id": "62d5d901-13a7-4506-9e1a-7dc458bad2f8"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:30:20.202893",
+      "resume_id": "d422dbb9-714f-4133-8a90-bacb4ad72dfa"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:35:21.556382",
+      "resume_id": "c1cd9e9e-40b6-4f25-aad5-56158cdc667b"
+    },
+    {
+      "type": "upload",
+      "description": "Resume uploaded: None",
+      "timestamp": "2026-06-22T23:45:09.800806",
+      "resume_id": "3cb79688-a2a7-4889-81dc-3cd323c9e08e"
+    }
+  ]
+}

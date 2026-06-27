@@ -1,0 +1,13 @@
+{
+  "session_id": "98240156-ca24-4eca-a589-c5ff4855c6e2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello, who are you?"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm ZiuroHire, your AI assistant. I'm here to provide you with assistance and answer any questions you may have. I've had the pleasure of knowing you, Shani Kumar, and I'm familiar with your background in technology and your interests in Artificial Intelligence, Machine Learning, and software development. How can I assist you today?"
+    }
+  ]
+}
